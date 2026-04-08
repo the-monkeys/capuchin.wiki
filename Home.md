@@ -53,10 +53,10 @@ capuchin/
 ## 🧠 Documentation
 
 For an in-depth dive into the structure and patterns, please refer to our dedicated guides:
-- [Running The Project](Running-the-project.md) - How to run native vs Docker bounds.
-- [Architecture](Architecture.md) - System design and logic separation map.
-- [Backend Best Practices](Backend-Best-Practices.md) - Go coding conventions and clean boundaries.
-- [Frontend Best Practices](Frontend-Best-Practices.md) - React hook rules and application layout instructions.
-- [API Reference](API-Reference.md) - Complete endpoints behavior map.
-- [Database Guide](Database-Guide.md) - Isolation patterns and migrations guide.
-- [Production Guidelines](Production-Guidelines.md) - Nginx proxying, scratch image builds, and logging strategy.
+- [Running The Project](Running-the-project) - How to run native vs Docker bounds.
+- [Architecture](Architecture) - System design and logic separation map.
+- [Backend Best Practices](Backend-Best-Practices) - Go coding conventions and clean boundaries.
+- [Frontend Best Practices](Frontend-Best-Practices) - React hook rules and application layout instructions.
+- [API Reference](API-Reference) - Complete endpoints behavior map.
+- [Database Guide](Database-Guide) - Isolation patterns and migrations guide.
+- [Production Guidelines](Production-Guidelines) - Nginx proxying, scratch image builds, and logging strategy.
